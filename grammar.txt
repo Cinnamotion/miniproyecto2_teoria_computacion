@@ -1,0 +1,16 @@
+# Gramática para expresiones aritméticas
+START -> E
+
+# Reglas de producción
+E -> E + T | E - T | T
+T -> T * F | T / F | T % F | F
+F -> ( E ) | NUM
+
+# Generador de números
+NUM -> DIGITOS
+
+# Un número puede tener 1 o más dígitos
+DIGITOS -> DIGITO | DIGITO DIGITOS
+
+# Dígitos del 0 al 9
+DIGITO -> 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
